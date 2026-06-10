@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Disease Detection</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            🌿 Plant Disease Detection
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#detect">Detection</a></li>
+            
+            
+            <li><a href="#overview">Overview</a></li>
+<li><a href="#howto">How To Use</a></li>
+<li><a href="#technology">Technology</a></li>
+<li><a href="#developer">Developer</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <h1>AI Powered Plant Disease Detection</h1>
+
+            <p>
+                Detect plant diseases instantly using Artificial Intelligence.
+                Upload a leaf image or capture directly from your camera.
+            </p>
+
+            <a href="#detect" class="hero-btn">
+                Start Detection
+            </a>
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <h2>About Our System</h2>
+
+        <p>
+            Plant Disease Detection helps farmers and researchers identify
+            crop diseases quickly using deep learning technology.
+            Upload an image and receive disease prediction with confidence score.
+        </p>
+
+    </section>
+    <section class="how-to-use" id="howto">
+
+    <h2>How To Use</h2>
+
+    <div class="glass-card">
+
+        <ol>
+            <li>Click Upload Image and select a leaf image.</li>
+            <li>Or click Open Camera to use your device camera.</li>
+            <li>Capture the image using the Capture button.</li>
+            <li>Click Analyze Plant.</li>
+            <li>View the detected disease and confidence score.</li>
+        </ol>
+
+    </div>
+
+</section>
+
+    <!-- Detection Section -->
+    <section class="detect-section" id="detect">
+
+        <h2>Plant Disease Analysis</h2>
+
+        <div class="detect-container">
+
+            <!-- Upload Card -->
+            <div class="glass-card">
+
+                <h3>Upload Plant Image</h3>
+
+                <div class="upload-box" onclick="imageInput.click()">
+
+                    <p>📂 Click Here To Upload Image</p>
+
+                </div>
+
+                <input
+                    type="file"
+                    id="imageInput"
+                    hidden
+                    accept="image/*">
+
+                <img
+                    id="preview"
+                    class="preview"
+                    alt="Preview">
+
+                <video
+    id="camera"
+    autoplay
+    playsinline
+    style="display:none;width:100%;border-radius:15px;">
+</video>
+
+               <canvas id="canvas" style="display:none;"></canvas>
+
+                <div class="button-group">
+
+                    <button onclick="imageInput.click()">
+                        Upload Image
+                    </button>
+
+                    <button onclick="openCamera()">
+                        Open Camera
+                    </button>
+
+                    <button onclick="captureImage()">
+                        Capture
+                    </button>
+
+                </div>
+
+                <button
+                    class="analyze-btn"
+                    onclick="analyzeImage()">
+                    Analyze Plant
+                </button>
+
+            </div>
+
+            <!-- Result Card -->
+            <div class="glass-card">
+
+                <h3>Analysis Result</h3>
+
+                <div id="resultBox">
+
+                    <p>
+                        Upload an image and click Analyze.
+                    </p>
+
+                </div>
+
+                <div class="progress-container">
+
+                    <div id="progressBar"></div>
+
+                </div>
+
+                <div id="percentage">
+                    0%
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    
+
+    </section>
+    <section class="project-overview" id="overview">
+
+    <h2>Project Overview</h2>
+
+    <div class="glass-card">
+
+        <p>
+            Plant Disease Detection is an Artificial Intelligence based
+            web application that helps farmers, agricultural researchers,
+            and students identify plant diseases instantly.
+        </p>
+
+        <p>
+            The system uses a Teachable Machine image classification model
+            trained on plant leaf images. Users can upload a leaf image
+            or capture one using the device camera. The AI model analyzes
+            the image and predicts the disease category along with a
+            confidence score.
+        </p>
+
+    </div>
+
+
+<section class="technologies" id="technology">
+
+    <h2>Technologies Used</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <h3>HTML5</h3>
+            <p>Website structure and layout.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>CSS3</h3>
+            <p>Modern responsive UI design.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>JavaScript</h3>
+            <p>Application functionality and AI integration.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>TensorFlow.js</h3>
+            <p>Machine learning model execution in browser.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Teachable Machine</h3>
+            <p>Plant disease classification model.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>GitHub Pages</h3>
+            <p>Website hosting platform.</p>
+        </div>
+
+    </div>
+
+</section>
+    <!-- Contact -->
+    
+    <section class="developer" id="developer">
+
+    <h2>Developer</h2>
+
+    <div class="glass-card">
+
+        
+
+        <p>
+            Developed by <b>Ann Riya Roy</b>, B.Tech Computer Science and Engineering Student at TIST.
+        </p>
+
+       
+
+    </div>
+
+</section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>Plant Disease Detection System</h3>
+
+        <p>
+            Powered by AI • Deep Learning • Smart Farming
+        </p>
+
+    </footer>
+
+    
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+<script src="script.js"></script>
+</body>
+
+</body>
+</html>
